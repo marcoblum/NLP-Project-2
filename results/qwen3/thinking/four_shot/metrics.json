@@ -1,0 +1,10 @@
+{
+  "run_id": "hkq1q9ji",
+  "variant": "four_shot",
+  "thinking": true,
+  "accuracy": 0.148,
+  "invalid_rate": 0.852,
+  "n_examples": 250,
+  "session_time_seconds": 6019.88001008518,
+  "peak_gpu_memory_gib": 12.079984664916992
+}

@@ -1,0 +1,10 @@
+{
+  "run_id": "gzrmleuu",
+  "variant": "structured",
+  "thinking": true,
+  "accuracy": 0.74,
+  "invalid_rate": 0.247,
+  "n_examples": 1000,
+  "session_time_seconds": 22145.81776679866,
+  "peak_gpu_memory_gib": 11.609524726867676
+}

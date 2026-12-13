@@ -1,0 +1,14 @@
+{
+  "run_id": "lnceslk5",
+  "variant": "zero_shot",
+  "thinking": true,
+  "max_new_tokens": 2048,
+  "batch_size": 8,
+  "parser_version": "v2",
+  "seed": 42,
+  "accuracy": 0.904,
+  "invalid_rate": 0.028,
+  "n_examples": 250,
+  "session_time_seconds": 10888.69025284797,
+  "peak_gpu_memory_gib": 11.243995189666748
+}

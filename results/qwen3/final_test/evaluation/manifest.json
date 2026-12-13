@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "config": {
+      "model": "Qwen/Qwen3-8B",
+      "dataset": "amarfurt/art-nlp-hs26",
+      "initialization": "pretrained_llm",
+      "method": "prompt_engineering",
+      "prompt_variant": "zero_shot",
+      "split": "test",
+      "thinking": true,
+      "max_new_tokens": 2048,
+      "batch_size": 8,
+      "n_examples": 1532,
+      "seed": 42,
+      "quantization": "8-bit",
+      "parser_version": "v2",
+      "do_sample": true,
+      "few_shot_examples": 0,
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 20
+    },
+    "dataset_fingerprint": "aad14f5d791b794d"
+  },
+  "run_id": "8c788e82"
+}

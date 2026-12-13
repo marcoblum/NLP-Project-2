@@ -1,0 +1,74 @@
+{
+  "zero_shot": {
+    "variant": "zero_shot",
+    "thinking": false,
+    "parser_version": "v2",
+    "n_examples": 1000,
+    "original_accuracy": 0.781,
+    "accuracy": 0.781,
+    "invalid_rate": 0.0
+  },
+  "structured": {
+    "variant": "structured",
+    "thinking": false,
+    "parser_version": "v2",
+    "n_examples": 1000,
+    "original_accuracy": 0.837,
+    "accuracy": 0.837,
+    "invalid_rate": 0.0
+  },
+  "one_shot": {
+    "variant": "one_shot",
+    "thinking": false,
+    "parser_version": "v2",
+    "n_examples": 1000,
+    "original_accuracy": 0.494,
+    "accuracy": 0.494,
+    "invalid_rate": 0.0
+  },
+  "two_shot": {
+    "variant": "two_shot",
+    "thinking": false,
+    "parser_version": "v2",
+    "n_examples": 1000,
+    "original_accuracy": 0.471,
+    "accuracy": 0.6,
+    "invalid_rate": 0.0
+  },
+  "four_shot": {
+    "variant": "four_shot",
+    "thinking": false,
+    "parser_version": "v2",
+    "n_examples": 1000,
+    "original_accuracy": 0.538,
+    "accuracy": 0.789,
+    "invalid_rate": 0.0
+  },
+  "structured_thinking": {
+    "variant": "structured",
+    "thinking": true,
+    "parser_version": "v2",
+    "n_examples": 1000,
+    "original_accuracy": 0.74,
+    "accuracy": 0.74,
+    "invalid_rate": 0.247
+  },
+  "zero_shot_thinking": {
+    "variant": "zero_shot",
+    "thinking": true,
+    "parser_version": "v2",
+    "n_examples": 250,
+    "original_accuracy": 0.852,
+    "accuracy": 0.852,
+    "invalid_rate": 0.112
+  },
+  "four_shot_thinking": {
+    "variant": "four_shot",
+    "thinking": true,
+    "parser_version": "v2",
+    "n_examples": 250,
+    "original_accuracy": 0.148,
+    "accuracy": 0.636,
+    "invalid_rate": 0.36
+  }
+}

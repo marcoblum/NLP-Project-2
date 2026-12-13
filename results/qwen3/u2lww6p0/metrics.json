@@ -1,0 +1,12 @@
+{
+  "run_id": "u2lww6p0",
+  "variant": "four_shot",
+  "split": "validation",
+  "accuracy": 0.538,
+  "invalid_rate": 0.313,
+  "n_examples": 1000,
+  "inference_time_seconds": 457.7990224901587,
+  "seconds_per_sample": 0.4577990224901587,
+  "samples_per_second": 2.1843646466534277,
+  "peak_gpu_memory_gib": 12.503072738647461
+}

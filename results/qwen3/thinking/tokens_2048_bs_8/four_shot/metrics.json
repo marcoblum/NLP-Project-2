@@ -1,0 +1,14 @@
+{
+  "run_id": "2uoqpnrk",
+  "variant": "four_shot",
+  "thinking": true,
+  "max_new_tokens": 2048,
+  "batch_size": 8,
+  "parser_version": "v2",
+  "seed": 42,
+  "accuracy": 0.84,
+  "invalid_rate": 0.116,
+  "n_examples": 250,
+  "session_time_seconds": 15202.82619241625,
+  "peak_gpu_memory_gib": 11.560805320739746
+}
