@@ -1,0 +1,7 @@
+category,count
+All correct,449
+All wrong (valid LLM),77
+"Random wrong, Pretrained correct",294
+"Both BERT wrong, LLM correct",327
+"Both BERT correct, LLM wrong (valid)",78
+Invalid LLM output,60

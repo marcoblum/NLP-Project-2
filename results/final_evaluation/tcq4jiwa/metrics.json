@@ -1,0 +1,16 @@
+{
+  "model": "BERT Random",
+  "run_id": "tcq4jiwa",
+  "validation": {
+    "accuracy": 0.676,
+    "loss": 0.6220882635116577,
+    "n_examples": 1000,
+    "invalid_rate": 0.0
+  },
+  "test": {
+    "accuracy": 0.5345953002610966,
+    "loss": 0.8595826804793535,
+    "n_examples": 1532,
+    "invalid_rate": 0.0
+  }
+}

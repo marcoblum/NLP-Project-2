@@ -1,0 +1,13 @@
+feature,threshold,group,model,n,accuracy_pct
+max_tokens,33.0,At or below train median,BERT Random,689,52.83018867924528
+max_tokens,33.0,At or below train median,BERT Pretrained,689,56.60377358490566
+max_tokens,33.0,At or below train median,Qwen3-8B,689,80.55152394775037
+max_tokens,33.0,Above train median,BERT Random,843,53.97390272835113
+max_tokens,33.0,Above train median,BERT Pretrained,843,53.618030842230134
+max_tokens,33.0,Above train median,Qwen3-8B,843,77.46144721233689
+unknown_word_share,0.0,At or below train median,BERT Random,1026,53.021442495126706
+unknown_word_share,0.0,At or below train median,BERT Pretrained,1026,55.0682261208577
+unknown_word_share,0.0,At or below train median,Qwen3-8B,1026,78.75243664717348
+unknown_word_share,0.0,Above train median,BERT Random,506,54.34782608695652
+unknown_word_share,0.0,Above train median,BERT Pretrained,506,54.74308300395257
+unknown_word_share,0.0,Above train median,Qwen3-8B,506,79.05138339920948

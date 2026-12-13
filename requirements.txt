@@ -1,0 +1,23 @@
+# PyTorch
+torch==2.11.0
+
+# NLP and Transformers
+transformers==5.27.0
+datasets==5.2.0
+
+# LLM inference and quantization
+accelerate==1.16.0
+bitsandbytes==0.50.2
+
+# Experiment tracking
+wandb==0.31.3
+
+# Data analysis and visualization
+numpy==2.5.5
+pandas==3.1.1
+matplotlib==3.11.2
+scikit-learn==1.10.0
+
+# Notebook environment
+tqdm==4.70.1
+ipykernel==7.4.0

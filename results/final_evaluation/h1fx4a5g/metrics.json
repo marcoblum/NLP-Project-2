@@ -1,0 +1,16 @@
+{
+  "model": "BERT Pretrained",
+  "run_id": "h1fx4a5g",
+  "validation": {
+    "accuracy": 0.79,
+    "loss": 0.5579036958217621,
+    "n_examples": 1000,
+    "invalid_rate": 0.0
+  },
+  "test": {
+    "accuracy": 0.5496083550913838,
+    "loss": 1.3146092596004277,
+    "n_examples": 1532,
+    "invalid_rate": 0.0
+  }
+}
